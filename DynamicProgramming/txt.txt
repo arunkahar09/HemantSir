@@ -1,0 +1,4 @@
+Lcs (lower Subcommon Seq)
+
+for(int i=0;i<=m;i++){
+
